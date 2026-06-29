@@ -1,0 +1,411 @@
+Build a complete, production-ready frontend for AIMOS — AI Marketing Operating System, a premium SaaS platform that replaces an entire marketing team for startups, founders, creators, and small businesses.
+
+CRITICAL DESIGN MANDATE
+This product must not look AI-generated. Reject every default. The UI should look like it was designed by a world-class product design team at a well-funded SaaS company. Someone seeing a screenshot should immediately believe this is a real, paid, polished software product.
+Hard prohibitions:
+
+No purple gradients, neon blues, or glowing cyberpunk aesthetics
+No generic admin dashboard layouts
+No cookie-cutter SaaS templates or shadcn default styling
+No empty hero sections with floating blobs
+No ChatGPT-style interfaces
+No repetitive card grids with identical layouts on every page
+
+What this should feel like:
+
+The design language should sit at the intersection of Linear's density and precision, Stripe Dashboard's data clarity, Notion's calm editorial quality, and Vercel's typographic confidence — without directly copying any of them. Create an original design language that communicates: marketing strategy, brand intelligence, business growth, creative production, and automation — not "AI chatbot."
+
+DESIGN SYSTEM
+Invent your own cohesive design language. Make deliberate, opinionated choices. Do not reach for defaults.
+Color: Choose a sophisticated, non-stereotypical palette. Think editorial branding agencies, not tech startups. Use a dark, rich primary surface (not pure black, not generic gray) with one warm or editorial accent color (amber, terracotta, sage, warm slate — your choice, but it must be distinctive and consistent). Reserve the accent for meaningful moments only — CTAs, active states, metric highlights. Use muted, desaturated supporting colors for everything else. The palette should feel premium at first glance.
+Typography: Select two typefaces with clear hierarchy. Use a characterful display or editorial serif for hero numbers, page titles, and marketing-facing copy. Use a clean, modern sans-serif for all UI copy, labels, and data. Set a deliberate type scale — headings should feel large and confident, body text should be highly readable, and data labels should be compact and precise. Typography is the primary design tool here — use it boldly.
+Spacing & Layout: Use a generous, structured grid. Pages should feel spacious but information-dense where needed. Sidebar navigation. Consistent internal padding. Dense data tables and calendars should feel tight and precise, not cramped.
+Components: Highly polished, slightly opinionated components. Buttons with clear hierarchy (primary, secondary, ghost). Inputs with subtle focus states. Cards that vary in weight and emphasis — not every card should look identical. Use depth (subtle borders, surface elevation) rather than heavy shadows.
+Icons: Use a single consistent icon family throughout. Lucide or Phosphor preferred. Never mix families.
+Motion: Tasteful, purposeful animations only. Page transitions (fade + slight upward translate). Staggered list item entry. Spring-physics hover states on interactive cards. Smooth sidebar collapse/expand. Number counter animations on metrics. Skeleton loaders with shimmer on every loading state. Never add animation for decoration — every motion must serve UX.
+
+PAGES TO BUILD
+Build every page below with full functionality using realistic mock data, local state, and simulated async operations. No dead buttons. No placeholder screens. Every interaction must work.
+
+1. LANDING PAGE
+A premium marketing page for AIMOS.
+Hero: Bold editorial headline communicating the value proposition ("Your entire marketing team, automated."). Subheadline. Two CTAs: "Start free" and "See how it works." A live animated product preview (the dashboard) visible below the fold — not a static screenshot, a rendered mini version of the actual UI.
+Social proof bar: Logos of recognizable platforms it integrates with (LinkedIn, Instagram, X, Meta, Google, etc.)
+Features section: Three to four feature blocks with real product UI illustrations (render actual component previews, not generic icons). Each block shows a distinct workflow: Research & Strategy, Content Generation, Publishing & Calendar, Analytics & CRM.
+How it works: A numbered, animated step flow showing the full AIMOS workflow from onboarding to continuous optimization.
+Pricing section: Three tiers (Free, Pro, Agency) with detailed feature comparison. Pro tier highlighted.
+Testimonials: Three realistic testimonial cards from founder/startup personas.
+Footer: Full footer with product links, company links, social links, legal links.
+
+2. AUTHENTICATION
+Sign Up page: Clean, centered layout. Email + password fields. Google OAuth button. Link to sign in. Subtle animated background (not distracting — a very slow, minimal motion).
+Sign In page: Same design language. "Forgot password" link.
+Forgot Password / Reset Password pages: Minimal, clean, friendly copy.
+Email Verification page: Illustrated confirmation state with next-step CTA.
+After authentication, route to workspace selection or onboarding.
+
+3. WORKSPACE CREATION & SELECTION
+If a user has multiple workspaces (for agency use), show a clean workspace switcher screen. Cards per workspace showing brand logo, name, plan badge, and last active. A "+ Create new workspace" card at the end.
+
+4. ONBOARDING WIZARD
+This is one of the most important pages. Make it exceptional.
+Design: Full-screen, step-by-step wizard. Progress bar at top showing steps completed. Clean, calm design — not overwhelming. Each step feels like a thoughtful conversation, not a form.
+Steps:
+
+Step 1 — Welcome: Animated welcome screen. "Let's build your AI marketing team." Single CTA to begin.
+Step 2 — Company basics: Business name, industry (searchable dropdown with icons per category), website URL (with a "scan my website" button that shows a fake scanning animation and auto-fills fields), location, business stage.
+Step 3 — Product/Service: What do you sell? Description textarea with AI assist button. Add multiple products/services.
+Step 4 — Target audience: Who are your customers? Age range, job titles, interests, pain points. Show a live "Audience Persona" card being built in real time on the right side as the user fills in fields.
+Step 5 — Goals: Multi-select cards for marketing goals (Brand awareness, Lead generation, Sales conversion, Community building, Thought leadership, Local visibility). Animated selection states.
+Step 6 — Platforms: Platform selection with animated cards. LinkedIn, Instagram, X/Twitter, Facebook, YouTube, Email, TikTok, Google. Each card shows the platform logo and a one-line description of what AIMOS can do there.
+Step 7 — Existing branding: Upload logo, select or enter brand colors (color picker), describe existing brand voice. Option: "I don't have branding yet — generate one for me."
+Step 8 — Budget & posting frequency: Slider for monthly content budget. Frequency selector (daily / 3x week / weekly / custom).
+Step 9 — AI is setting up your workspace: Full-screen animated AI setup experience. Show a visual pipeline of what's happening: "Analyzing your industry → Researching competitors → Building your Brand DNA → Generating your strategy → Setting up your content calendar." Each step completes with a checkmark. Real fake progress — takes about 6–8 seconds total with staggered completions. This is NOT a spinner. It is a beautiful, informative sequence.
+Step 10 — Ready: Summary of what was built. Brand kit preview, strategy summary card, first campaign preview. CTA: "Enter your workspace."
+
+
+5. MAIN APPLICATION LAYOUT
+Sidebar navigation (collapsible):
+Fixed left sidebar. At the top: workspace logo + name + workspace switcher dropdown. Below: navigation items grouped by section.
+Navigation items:
+
+Dashboard (home icon)
+PLAN: Research, Competitors, Audience, Strategy, Brand DNA
+CREATE: Content Generator, Image Generator, Video Generator, Email Campaigns, Templates, Asset Library
+PUBLISH: Content Calendar, Scheduler, Social Accounts
+GROW: Analytics, CRM, Leads, Automation
+TEAM: Collaboration, Approvals, Activity
+SETTINGS: Workspace, Integrations, AI Settings, Billing, Team
+
+Bottom of sidebar: User avatar, name, role, settings shortcut.
+Sidebar collapses to icon-only mode. Smooth animation on collapse.
+Top bar: Breadcrumb on left. Global search bar (center or right). Notification bell with count badge. Quick "Create" button (opens command palette or quick-action menu). User avatar.
+Command palette: Accessible via Cmd+K. Fuzzy search across all pages, actions, and content. Groups results by category. Keyboard navigable.
+
+6. DASHBOARD
+The dashboard should feel alive. Not static cards — a dynamic command center.
+Layout:
+Top row: Four metric stat tiles — Marketing Health Score (large number with a circular progress ring), Posts This Month, New Leads, Avg Engagement Rate. Each tile shows a delta vs last period (up/down arrow + percentage in color-coded text).
+Second row: Two-column layout.
+
+Left (wider): "Campaign Performance" — a multi-line chart showing reach, engagement, and follower growth over 30 days. Beautiful, interactive chart with hover tooltips. Platform filter tabs above the chart (All / LinkedIn / Instagram / X / Email).
+Right (narrower): "AI Recommendations" — a vertical list of 3–4 intelligent suggestion cards. Each card has an AI brain icon, a recommendation headline, a one-line explanation, and a quick action button ("Generate now", "Review", "Schedule"). Cards have subtle left-border accent colors coding urgency.
+
+Third row: Three-column layout.
+
+Left: "Upcoming Posts" — a mini calendar preview of the next 7 days with colored dots per platform showing scheduled posts. Click any day to go to that day in the full calendar.
+Center: "Recent Leads" — a compact list of the 5 most recent leads with handle, platform icon, intent badge (High/Medium/Low in colored pills), and a "View" button.
+Right: "Competitor Pulse" — latest activity from tracked competitors. Each entry shows competitor name, what changed (e.g., "Posted 4x this week — up 33%"), and a "View report" link.
+
+Fourth row: "Recent AI Generations" — a horizontal scrollable row of recently generated content cards. Each card shows platform icon, content preview (truncated), quality score badge, and status chip (Draft / Scheduled / Published).
+Bottom: "Activity Feed" — a chronological list of recent actions across the workspace (AI generated content, posts published, leads captured, team member actions). Each item has an icon, description, timestamp, and avatar of who/what triggered it.
+
+7. BRAND DNA
+Full page for the brand identity system.
+Header: Brand name, logo preview, Brand Health Score (large circular gauge), last updated timestamp, "Edit Brand Kit" button, "Regenerate" button.
+Sections (tab or accordion navigation):
+
+Voice & Tone: Brand personality traits (shown as interactive tag chips). Per-platform tone cards (LinkedIn: Professional / Instagram: Warm / X: Sharp / Email: Direct). Editable text areas for each tone.
+Visual Identity: Color palette swatches (primary, secondary, accent, background, text) with HEX codes, copy button. Typography selections showing font name + sample text in that font. Visual style description.
+Content Pillars: 3–5 content pillar cards. Each card shows pillar name, icon, description, example post topics. Drag-to-reorder. Add/remove pillars.
+Keywords & Hashtags: Tag-style display of target keywords. Separate section for hashtag stacks (primary, secondary, niche). Edit mode.
+CTA Framework: Table showing funnel stage (Awareness / Consideration / Conversion) → CTA text → platform applicability.
+Brand Compliance: A "Brand Compliance Checker" tool — paste any text and get an instant score (0–100) with specific feedback on what aligns or conflicts with brand guidelines.
+
+
+8. MARKET RESEARCH
+Layout: Two-panel. Left: research configuration. Right: results/output.
+Inputs: Industry (pre-filled from onboarding). Keywords to research. Geographic focus. Competitor URLs to include. Research depth selector (Quick / Standard / Deep).
+Output panels (tabs):
+
+Industry Overview: Key stats cards (market size, growth rate, key players count). A trend chart. Paragraph summary.
+Audience Intelligence: Generated audience persona cards (2–3 personas). Each persona card shows: name, avatar illustration, age/role/company size, pain points, goals, preferred content formats, best platforms.
+Keyword Research: Table with keyword, search volume, difficulty score, trend sparkline, recommended use. Filterable, sortable.
+Content Trends: A grid of trending topic cards with topic name, growth percentage, recommended content angle, one-click "Generate post about this" button.
+Strategic Gaps: A list of identified opportunities — topics competitors aren't covering that the user can own. Each gap card has a gap description, estimated opportunity score, and a "Build campaign around this" CTA.
+
+"Run Research" button triggers an animated AI pipeline sequence (matching the onboarding setup animation pattern) before populating results.
+
+9. COMPETITOR ANALYSIS
+Add competitors: Input field + "Add" button. Each added competitor shows as a card with their logo (fetched from URL), domain, and platform icons for where they're active.
+Per-competitor view: Click a competitor to expand their full profile.
+
+Activity summary (posts/week, platforms, avg engagement estimate)
+Top performing content themes (tag cloud or horizontal bar chart)
+Posting frequency chart (weekly heatmap — days vs time of day)
+Sample content examples (cards with fake post previews)
+Strategic assessment ("What they do well" / "What they miss" — two-column cards)
+
+Competitive landscape overview: A 2×2 positioning matrix (Content Volume vs Engagement Quality) with competitor logos plotted as draggable nodes and the user's brand also plotted (highlighted differently). This should be a real interactive SVG chart.
+Weekly delta alerts: A "Changes Since Last Week" section at the top showing what changed across all competitors since the last analysis run. Badge counts per competitor.
+
+10. CAMPAIGN PLANNER
+Campaign list view: Table/card toggle. Each campaign shows name, status badge (Draft / Active / Completed / Paused), date range, platforms, post count, lead count generated, performance score.
+Create Campaign flow (wizard):
+
+Campaign name + objective selection (cards with icons)
+Duration selector (date range picker)
+Platform selection (multi-select)
+Target audience (link to an audience persona or create new)
+Budget
+KPI targets (reach, engagement rate, leads)
+AI generates campaign brief — shown in a live typewriter animation
+
+Campaign detail page:
+
+Campaign header with key stats
+Campaign brief (editable rich text)
+Content pieces table (showing all posts in this campaign, status, platform, scheduled date, quality score)
+Performance vs KPI tracker (progress bars for each KPI)
+Timeline view of the campaign
+
+
+11. CONTENT GENERATOR
+This is a core page — make it feel powerful.
+Layout: Three-panel layout.
+
+Left panel: Generation controls
+Center panel: Generated content output
+Right panel: Quality analysis + media preview
+
+Left panel:
+
+Platform selector (icon tabs: LinkedIn, Instagram, X, Email, Blog, YouTube)
+Content type selector (changes based on platform: Post / Thread / Carousel / Reel Script / Newsletter / Article)
+Topic input (text field with "Suggest topics" AI button)
+Campaign association dropdown
+Tone override (use brand tone / override for this post)
+Content pillar selector
+"Generate" button (large, prominent, branded)
+
+Center panel (after generation):
+
+Staggered card entry animation as posts appear. Each generated content card shows:
+
+Platform icon badge
+Content body (full text, inline editable)
+Character count with platform limit indicator
+Hashtag block (editable)
+Status chip
+Action row: "Edit" / "Regenerate" / "Add to Calendar" / "Save to Library"
+
+Right panel:
+
+AI Quality Score — a circular gauge (0–100) with breakdown sub-scores: Relevance, Brand Alignment, Engagement Prediction, Platform Fit. Each sub-score shown as a small horizontal bar.
+Improvement suggestions — a bulleted list of specific, actionable suggestions from the AI.
+Image preview area — shows the associated generated image (or a generate image prompt).
+"A/B Variant" button — generates 2 alternative versions below.
+
+Bulk generation mode: A toggle that switches to a batch mode — generate 7 days or 30 days of content at once. Shows a progress pipeline animation while generating.
+
+12. AI IMAGE GENERATOR
+Layout: Split. Left: prompt controls. Right: image output gallery.
+Left:
+
+Topic/subject input
+Style selector (Brand Consistent / Photorealistic / Illustration / Minimalist / Bold Graphic)
+Aspect ratio selector (1:1 / 9:16 / 16:9 / 4:5) with visual icons
+Brand anchoring toggle ("Apply my brand colors and style")
+Number of variations (1 / 2 / 4)
+Advanced: negative prompt, detail level
+Generate button
+
+Right:
+
+Generated images in a responsive grid
+Hover each image: overlay with "Use this" / "Download" / "Regenerate variation" / "Edit"
+Selected image shows full preview below the grid
+Image history — horizontal scroll of previously generated images with timestamps
+
+
+13. AI VIDEO GENERATOR
+Show the full multi-step pipeline visually.
+Step 1 — Brief: Topic, platform (Reels / Shorts / LinkedIn), target duration (15s / 30s / 60s), hook style, CTA.
+Step 2 — Script & Storyboard: After AI generates, show the script in a structured editor. Left side: scene-by-scene script with narrator text, visual description, timing. Right side: storyboard preview — placeholder frames per scene with the visual description overlaid. User can edit each scene. "Looks good, proceed" button.
+Step 3 — Voice & Visuals: Voice selector (show 4–5 voice options as cards, each with a play preview button — fake audio play simulation). Image style for generated frames.
+Step 4 — Compilation: Full-screen compilation progress screen. Show pipeline stages: "Generating voiceover... ✓" → "Rendering scene 1... ✓" → "Rendering scene 2... ✓" → "Stitching video..." → "Adding subtitles..." → "Export complete ✓". Each stage has a progress bar. The whole sequence takes ~5 seconds with realistic fake timing.
+Step 5 — Output: Video player mockup (a styled video player UI with play/pause, timeline scrubber, volume — doesn't need to play real video, just look real). Below: Download button, Add to Calendar button, platform share buttons.
+
+14. EMAIL CAMPAIGNS
+Campaign list: Table with campaign name, status (Draft / Scheduled / Sent), subject line, recipients count, open rate %, CTR %. "Create Campaign" button.
+Campaign builder (full page):
+
+Left: step navigation (Setup → Design → Schedule → Review)
+Setup step: Campaign name, subject line (with AI generate button + character counter), preview text, sender name, from email, recipient list selector.
+Design step: Email body editor. Rich text with AI assist ("Rewrite this paragraph", "Make this shorter", "Improve CTA"). Preview panel on the right showing the email rendered in a simulated email client frame (desktop / mobile toggle).
+Schedule step: Date/time picker. Send now vs schedule toggle.
+Review step: Summary of all settings. Estimated send stats. Send / Schedule button.
+
+
+15. CONTENT CALENDAR
+This must be exceptional — one of the best parts of the product.
+Calendar views: Month (default) / Week / Day toggle. Platform filter tabs above calendar.
+Month view: Each day cell shows colored dot indicators per platform. Click a cell to see that day's posts in a slide-out panel on the right. Drag a post card between days to reschedule — with a smooth drag animation and drop confirmation.
+Week view: Column per day. Each post appears as a card in its time slot. Color-coded by platform. Shows status chip (Draft / Scheduled / Approved / Published / Failed).
+Post cards on calendar:
+
+Platform icon
+Content preview (truncated to one line)
+Status chip
+Hover: mini preview popup with full content + image thumbnail
+
+Slide-out panel (when clicking a day or post):
+
+Full post preview
+Edit inline
+Status change dropdown
+Move to different date
+Delete
+Quick stats if published (reach, engagement)
+
+Top bar: "Generate week of content" button, "Fill gaps" AI button (fills empty days with suggested content), bulk actions dropdown, filter by status.
+Status legend: Small color legend in top-right mapping colors to statuses.
+
+16. SOCIAL ACCOUNTS
+Connected accounts: Card grid showing each connected platform. Each card: platform logo, account name, follower count, last post date, connection status badge (Connected / Expired / Error), "Reconnect" / "Disconnect" buttons.
+Add account: Platform selector grid. Clicking a platform triggers a simulated OAuth flow (a modal showing a fake authorization screen, then success state).
+Publishing settings per platform: After clicking a connected account: publishing mode (Auto / Manual / Notification only), default hashtag sets, default CTA.
+
+17. ANALYTICS
+Top: Date range picker. Platform filter. "Export report" button.
+Overview row: Stat tiles — Total Reach, Total Impressions, Avg Engagement Rate, Follower Growth (net), Leads Generated.
+Main chart: A large, interactive multi-series line chart. Metric selector dropdown to switch between reach / impressions / engagement / follower growth. Smooth animated transitions when switching metrics. Hover tooltip showing all series values at a given date.
+Content Performance table: Sortable table — Post preview, Platform, Date, Reach, Engagement Rate, Saves, Comments, Quality Score. Click a row to see full post detail in a slide-out.
+Platform Comparison: A grouped horizontal bar chart comparing key metrics across all connected platforms side by side.
+Best Posting Times: A heatmap grid — days of week (columns) × time of day (rows). Color intensity shows engagement concentration. This tells users the best time to post. Beautiful color gradient on the heatmap cells.
+Content Type Breakdown: A donut chart showing performance split by content type (Video / Carousel / Image / Text). With custom HTML legend showing percentage and engagement rate per type.
+AI Insight Cards: Below the charts — 3 AI-generated insight cards in amber/warm-toned styling. Each has an insight headline, supporting data point, and a recommended action button.
+
+18. CRM — LEAD MANAGEMENT
+Pipeline view (default): A Kanban-style pipeline with columns: New → Contacted → Qualified → Converted / Lost. Lead cards in each column show: handle/name, platform icon, intent badge (High = green, Medium = amber, Low = gray), source post snippet, timestamp. Drag cards between columns.
+List view toggle: Sortable, filterable table. Columns: Name/Handle, Platform, Intent Score (numeric + color coded), Status, Source Post, Date Captured, Last Activity, Assigned To, Actions.
+Lead detail (slide-out or full page):
+
+Header: Avatar (initials), name/handle, platform, intent score gauge
+Original message from them (quoted block)
+AI-generated reply suggestion (with accept / edit / regenerate options)
+Timeline: chronological activity feed for this lead (captured, replied, status changed, note added)
+Notes: freeform text area with save
+Follow-up reminder: date picker + reminder type
+Status changer
+
+Filters: By platform, intent class, date range, status, assigned team member.
+Export: CSV / Excel export button.
+
+19. NOTIFICATIONS
+Notification center (full page, also accessible via bell icon slide-out):
+Grouped by: Today / Yesterday / Earlier.
+Notification types (each with a distinct icon and color treatment):
+
+New high-intent lead (green pulse dot)
+Post failed to publish (red)
+Competitor alert (amber)
+Content ready for review (blue)
+AI generation complete (purple)
+Team mention / comment (gray)
+Weekly analytics report ready (teal)
+Billing / plan alerts (orange)
+
+Mark all as read button. Per-notification: mark read, dismiss, go to related item.
+Notification settings page (under Settings): Toggle each notification type on/off for Email and In-App. Quiet hours configuration.
+
+20. ASSET LIBRARY
+Layout: Left sidebar with folder tree + tag filter. Main area: media grid.
+Grid view: Masonry or uniform grid of media assets. Hover: overlay with asset type badge, filename, date, action buttons (use, download, delete). Selection mode with checkboxes.
+List view toggle: Table with thumbnail, name, type, size, date added, used in (campaigns/posts count), tags.
+Upload: Drag-and-drop zone or click to browse. Multi-file upload with progress bars per file.
+Asset detail (modal): Large preview. Metadata panel: name (editable), type, dimensions/duration, size, date, tags (editable chips), used in (linked list of posts/campaigns).
+Search: Full-text search by name and tags. Filter by type (Image / Video / Logo / Document).
+
+21. TEMPLATES
+Library of reusable content templates.
+Browse view: Grid of template cards categorized by type (Social Post / Email / Campaign Brief / Brand Voice / Video Script). Each card shows template name, category badge, preview snippet, and "Use template" button.
+My templates: User-saved templates. Create new template from existing content.
+Template detail: Full template preview with variable placeholders highlighted. "Use this template" opens the relevant generator pre-filled.
+
+22. TEAM COLLABORATION & APPROVALS
+Team members page: Table of workspace members — avatar, name, email, role badge, last active, actions (edit role, remove). "Invite member" button opens a modal with email input + role selector.
+Approval workflow page:
+
+List of content items pending approval — content preview, platform, requester, requested date, "Review" button.
+Content review view: full content preview on left. Approval actions on right: "Approve & Schedule", "Request Changes" (opens comment input), "Reject". Comment thread below.
+
+Activity log: Chronological log of all workspace actions. Filterable by action type and team member. Each entry: avatar, action description, target (linked), timestamp.
+Version history (per content piece): Accessible from content editor. Timeline of all saved versions with diff highlighting between versions. Restore any previous version.
+
+23. WORKSPACE SETTINGS
+Tabbed settings page.
+Tabs:
+
+General: Workspace name, logo upload, timezone, language, date format.
+Brand Kit: Quick access to edit Brand DNA (links to Brand DNA page with edit mode open).
+AI Settings: Default LLM provider selector (dropdown), default image model, default voice for TTS, AI quality threshold slider (posts below X score auto-held for review), AI auto-approve threshold.
+Integrations: Grid of integration cards (each platform + tool). Status badge (Connected / Not connected). Connect / disconnect / reconfigure per integration.
+API Keys: Table of API keys with name, key (masked), created date, last used, copy/delete actions. "Generate new key" button.
+Notifications: All notification preference toggles (as above).
+Security: Password change, 2FA toggle (with QR code flow mock), session management (list of active sessions with revoke option).
+
+
+24. BILLING
+Current plan: Highlighted plan card showing plan name, price, billing cycle, next renewal date, key features included. "Upgrade plan" and "Manage billing" buttons.
+Plan comparison: Full pricing table showing all three tiers (Free / Pro / Agency) with feature-by-feature comparison. Current plan highlighted. Upgrade CTAs.
+Usage: Progress bars for key metered resources — AI content generations used this month, images generated, videos generated, team members, connected social accounts. Visual meter per resource.
+Billing history: Table with invoice date, description, amount, status (Paid / Pending), download PDF link.
+Payment method: Card display (masked) with update button.
+
+25. AI MEMORY
+A unique, transparent page showing what the AI has learned about this workspace.
+Layout: Three columns.
+
+Brand Memory: What the AI has learned about voice, tone, content preferences. Editable entries. "This content type performs best on LinkedIn: carousels." Each entry has a source tag and a confidence indicator. User can correct or delete entries.
+Audience Memory: Learned patterns about the audience — best times, best topics, engagement patterns. Same format.
+Performance Memory: What content formats, topics, and schedules have historically performed best. Shown as a ranked list with sparklines.
+
+At the bottom: "Reset memory" with a confirmation modal.
+
+26. HELP CENTER
+Clean, searchable knowledge base.
+Search bar at top (prominent).
+Category grid: Icon cards for Getting Started, Brand Setup, Content Generation, Publishing, Analytics, CRM, Integrations, Billing.
+Article list page: Category header. Article list with title, read time, last updated.
+Article page: Clean editorial reading layout. Table of contents sidebar. Breadcrumb navigation. "Was this helpful?" thumbs at bottom. Related articles section.
+
+FUNCTIONALITY REQUIREMENTS
+
+Every button, dropdown, modal, tab, and form must work.
+Use realistic, detailed mock data throughout — real-sounding company names, realistic post copy, real platform names, realistic analytics numbers.
+All tables must be sortable and filterable.
+All modals must open and close correctly with escape key support.
+All forms must validate with helpful inline error messages.
+Loading states: use skeleton loaders (animated shimmer) — never plain spinners except for small inline operations.
+Empty states: every empty list or section must show an illustrated empty state with a headline, description, and primary action. Never a blank area.
+Error states: helpful, actionable, on-brand error messages.
+Async operations: simulate with realistic timing (0.8–2.5 seconds for AI operations, 0.3–0.6 for UI operations). Show progress during wait.
+Toast notifications: use a toast system for action confirmations (e.g., "Post added to calendar", "Brand Kit saved", "Lead exported").
+
+
+RESPONSIVENESS
+
+Desktop-first design (1280px+ primary breakpoint)
+Fully functional at 1024px (laptop)
+Usable at 768px tablet (sidebar collapses to icon-only or drawer)
+Mobile at 375px (bottom tab navigation replaces sidebar, key workflows accessible)
+
+
+TECH STACK
+Use React with TypeScript. Tailwind CSS for styling — but override defaults aggressively to achieve the custom design language. Framer Motion for all animations. Recharts or Nivo for data visualization — customize every chart, no default chart.js styling. TanStack Table for all data tables. React Hook Form + Zod for all forms. Lucide React for icons (consistent, do not mix). Shadcn/ui as a base for accessible primitives only — visually customize everything so nothing looks like default shadcn.
+
+INTELLIGENCE MANDATE
+You have creative authority to improve this product. If you identify:
+
+A workflow that could be smoother
+A page that should exist but isn't listed
+A component pattern that would improve usability
+A dashboard widget that adds real value
+A micro-interaction that makes the product more delightful
+
+Add it. Do not restrict yourself to only what is listed. Build the product you would be proud to use.
+
+FINAL STANDARD
+Every screen should look like it was designed by a senior product designer with ten years of SaaS experience, built by a senior frontend engineer, and polished by a motion designer. The finished product should be indistinguishable from a real, launched SaaS product used by paying customers. A developer seeing the codebase should find it clean, organized, and scalable. A designer seeing the UI should be impressed by the intentionality and craft.
+Build AIMOS as if it is going to be demoed to investors tomorrow.
